@@ -1,0 +1,14 @@
+streamlit>=1.50
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+plotly>=5.20
+scipy>=1.11
+openpyxl>=3.1
+fpdf2>=2.7
+matplotlib>=3.8
+joblib>=1.3
+pytest>=8.0
+# optional: PNG export of saved charts
+# kaleido>=1.0
